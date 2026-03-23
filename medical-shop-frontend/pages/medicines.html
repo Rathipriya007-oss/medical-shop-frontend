@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medicines |Sri Sairam Medical Shop</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="brand">MediCare Shop</div>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="medicines.html" class="active">Medicines</a>
+        <a href="billing.html">Billing</a>
+        <a href="stock.html">Stock</a>
+        <a href="reports.html">Reports</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-header">
+        <h1 class="page-title">Medicine Management</h1>
+        <p class="page-subtitle">Add medicine details and show medicine list in table view.</p>
+      </div>
+
+      <div class="panel">
+        <h3>Add Medicine</h3>
+        <div class="form-grid" style="margin-top:16px;">
+          <div class="input-group"><label>Medicine Name</label><input type="text" placeholder="Paracetamol" /></div>
+          <div class="input-group"><label>Category</label><select><option>Tablet</option><option>Syrup</option><option>Capsule</option><option>Injection</option></select></div>
+          <div class="input-group"><label>Batch Number</label><input type="text" placeholder="BT-102" /></div>
+          <div class="input-group"><label>Expiry Date</label><input type="date" /></div>
+          <div class="input-group"><label>Stock Quantity</label><input type="number" placeholder="50" /></div>
+          <div class="input-group"><label>Price</label><input type="number" placeholder="25" /></div>
+        </div>
+        <div style="margin-top:16px;"><button>Save Medicine</button></div>
+      </div>
+
+      <div class="panel" style="margin-top:22px;">
+        <h3>Medicine List</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Medicine</th>
+                <th>Category</th>
+                <th>Batch</th>
+                <th>Expiry</th>
+                <th>Stock</th>
+                <th>Price</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Paracetamol</td><td>Tablet</td><td>BT101</td><td>2026-09-10</td><td>120</td><td>₹25</td><td><span class="badge success">Available</span></td></tr>
+              <tr><td>2</td><td>Amoxicillin</td><td>Capsule</td><td>BT208</td><td>2025-12-01</td><td>8</td><td>₹80</td><td><span class="badge warning">Low Stock</span></td></tr>
+              <tr><td>3</td><td>Cough Syrup</td><td>Syrup</td><td>BT340</td><td>2024-12-20</td><td>0</td><td>₹95</td><td><span class="badge danger">Expired</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>© 2026 Sri Sairam Medical Shop</p></div></footer>
+</body>
+</html>

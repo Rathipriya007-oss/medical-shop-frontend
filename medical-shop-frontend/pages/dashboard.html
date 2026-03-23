@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard |Sri Sairam Medical Shop</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="brand">MediCare Shop</div>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="medicines.html">Medicines</a>
+        <a href="billing.html">Billing</a>
+        <a href="stock.html">Stock</a>
+        <a href="reports.html">Reports</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-header">
+        <h1 class="page-title">Dashboard</h1>
+        <p class="page-subtitle">Overview of medicines, sales, and stock status.</p>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="stat-card"><h4>Total Medicines</h4><div class="value">300</div></div>
+        <div class="stat-card"><h4>Low Stock</h4><div class="value">18</div></div>
+        <div class="stat-card"><h4>Expired Items</h4><div class="value">7</div></div>
+        <div class="stat-card"><h4>Today Sales</h4><div class="value">₹4,850</div></div>
+        <div class="stat-card"><h4>Monthly Sales</h4><div class="value">₹78,500</div></div>
+      </div>
+
+      <div class="content-grid">
+        <div class="panel">
+          <h3>Recent Alerts</h3>
+          <ul class="steps-list" style="margin-top: 12px;">
+            <li>Vitamin C stock is below reorder level.</li>
+            <li>3 medicines are near expiry this month.</li>
+            <li>Billing count increased by 12% this week.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Quick Actions</h3>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:16px;">
+            <a class="button" href="medicines.html">Manage Medicines</a>
+            <a class="button" href="billing.html">Create Bill</a>
+            <a class="button" href="reports.html">View Reports</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>© 2026 Sri Sairam Medical Shop</p></div></footer>
+</body>
+</html>
